@@ -35,7 +35,7 @@
       'faq.q4': '¿La información de mis clientes está segura?', 'faq.a4': 'Cada persona ve solo lo que necesita. Las limpiadoras nunca ven teléfonos ni pagos de los clientes, y el código de la caja solo aparece después de tocar "Voy en camino".',
       'faq.q5': '¿Puedo probarla primero?', 'faq.a5': 'Sí. Pide acceso anticipado y te ayudamos a empezar.',
       'dl.h': 'Muy pronto en tu teléfono', 'dl.sub': 'Tended está casi lista para App Store y Google Play. ¿Quieres entrar antes? Escríbenos y te ayudamos a empezar.', 'dl.soon': 'pronto', 'dl.mail': 'Escríbenos:',
-      'ft.privacy': 'Política de privacidad', 'ft.terms': 'Términos de uso'
+      'ft.privacy': 'Política de privacidad', 'ft.terms': 'Términos de uso', 'ft.proud': 'Orgullosamente canadiense'
     },
     pt: {
       'nav.how': 'Como funciona', 'nav.pricing': 'Preços', 'nav.faq': 'Perguntas',
@@ -71,7 +71,7 @@
       'faq.q4': 'As informações dos meus clientes ficam seguras?', 'faq.a4': 'Cada pessoa vê só o que precisa. As diaristas nunca veem telefones nem pagamentos dos clientes, e o código da caixa só aparece depois de tocar "Estou a caminho".',
       'faq.q5': 'Posso testar antes?', 'faq.a5': 'Sim. Peça acesso antecipado e a gente te ajuda a começar.',
       'dl.h': 'Em breve no seu celular', 'dl.sub': 'O Tended está quase pronto para a App Store e o Google Play. Quer entrar antes? Escreva para a gente e te ajudamos a começar.', 'dl.soon': 'em breve', 'dl.mail': 'Escreva para:',
-      'ft.privacy': 'Política de privacidade', 'ft.terms': 'Termos de uso'
+      'ft.privacy': 'Política de privacidade', 'ft.terms': 'Termos de uso', 'ft.proud': 'Orgulhosamente canadense'
     }
   };
   var nodes = Array.prototype.slice.call(document.querySelectorAll('[data-i18n]'));
