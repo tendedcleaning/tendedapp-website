@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Your plan | Tended</title><link rel="icon" href="/assets/mark.svg" type="image/svg+xml"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/site.css"></head>
+<body><main class="page"><div class="wrap center">
+<div id="done"><h1>You're all set<span class="dot">.</span></h1><p>Your plan is ready. Go back to the Tended app: your plan shows in Settings.</p></div>
+<div id="cancel" hidden><h1>No problem<span class="dot">.</span></h1><p>Nothing was charged. You can choose a plan any time from Settings in the Tended app.</p></div>
+<div id="back" hidden><h1>All done<span class="dot">.</span></h1><p>Go back to the Tended app whenever you're ready.</p></div>
+<p><a class="btn navy" href="/">Back to Tended</a></p>
+</div></main>
+<script>
+  // Stripe sends people here with ?billing=done (paid), cancel (left the payment page) or back (from Manage billing).
+  var v = new URLSearchParams(location.search).get('billing');
+  if (v === 'cancel' || v === 'back') { document.getElementById('done').hidden = true; document.getElementById(v).hidden = false; }
+  // Spanish and Portuguese, for owners using the app in those languages.
+  var lang = (localStorage.getItem('tended.lang') || navigator.language || 'en').slice(0, 2);
+  var t = {
+    es: { done: ['Todo listo', 'Tu plan está listo. Vuelve a la app Tended: tu plan aparece en Ajustes.'], cancel: ['No pasa nada', 'No se cobró nada. Puedes elegir un plan cuando quieras desde Ajustes en la app Tended.'], back: ['Listo', 'Vuelve a la app Tended cuando quieras.'], btn: 'Volver a Tended' },
+    pt: { done: ['Tudo pronto', 'Seu plano está pronto. Volte para o app Tended: seu plano aparece em Ajustes.'], cancel: ['Sem problema', 'Nada foi cobrado. Você pode escolher um plano quando quiser em Ajustes no app Tended.'], back: ['Pronto', 'Volte para o app Tended quando quiser.'], btn: 'Voltar para o Tended' }
+  }[lang];
+  if (t) ['done', 'cancel', 'back'].forEach(function (id) { var el = document.getElementById(id); el.querySelector('h1').firstChild.textContent = t[id][0]; el.querySelector('p').textContent = t[id][1]; });
+  if (t) document.querySelector('.btn').textContent = t.btn;
+</script></body></html>
