@@ -44,7 +44,7 @@
       'hero.lead': 'Agenda, sua equipe, lembretes para clientes e faturas, tudo num app simpático. Menos correria, mais brilho.',
       'hero.cta': 'Quero acesso antecipado', 'hero.cta2': 'Ver como funciona',
       'hero.tiny': 'Diaristas e clientes usam sempre de graça.',
-      'ph.today': 'Hoje', 'ph.job': 'Limpeza regular · 2 h', 'ph.onway': 'Estou a caminho', 'ph.job2': 'Limpeza pesada · 3 h', 'ph.note': 'Fatura TC-0107 paga + $20 de gorjeta',
+      'ph.today': 'Hoje', 'ph.job': 'Limpeza regular · 2 h', 'ph.onway': 'Estou a caminho', 'ph.job2': 'Limpeza profunda · 3 h', 'ph.note': 'Fatura TC-0107 paga + $20 de gorjeta',
       'fl.reminder': 'Lembrete enviado', 'fl.lockbox': 'Código da caixa liberado', 'fl.paid': 'Pago!',
       'tk.1': 'Agenda', 'tk.2': 'Horas da equipe', 'tk.3': 'Lembretes por SMS', 'tk.4': 'Faturas no mesmo dia', 'tk.5': 'Gorjetas', 'tk.6': 'Códigos de acesso', 'tk.7': 'Impostos calculados', 'tk.8': '3 idiomas',
       'who.h': 'Um app, três chapéus', 'who.sub': 'Cada pessoa tem a sua própria tela, feita para ela.',
