@@ -139,11 +139,15 @@
     <div class="wrap">
       <h2 class="center"><span data-i18n="pr.h">Simple pricing</span><span class="dot">.</span></h2>
       <p class="sub center" data-i18n="pr.sub">No fee per cleaner. Cleaners and clients never pay.</p>
-      <div class="plans">
+      <div class="cur" role="group" aria-label="Currency">
+        <button type="button" data-cur="CA" aria-pressed="true" data-i18n="cur.ca">Canada · CA$</button>
+        <button type="button" data-cur="US" aria-pressed="false" data-i18n="cur.us">United States · US$</button>
+      </div>
+      <div class="plans three">
         <article class="plan">
           <h3 data-i18n="pr.solo">Solo</h3>
           <p class="who" data-i18n="pr.solo.who">For cleaners who work on their own</p>
-          <p class="price">CA$29.99<small data-i18n="pr.mo">/month</small></p>
+          <p class="price"><span class="amt" data-cad="CA$29.99" data-usd="US$29.99">CA$29.99</span><small data-i18n="pr.mo">/month</small></p>
           <ul>
             <li data-i18n="pr.f1">Clients, schedule and invoices</li>
             <li data-i18n="pr.f2">Client app and reminders</li>
@@ -155,14 +159,31 @@
           <p class="badge" data-i18n="pr.fav">Most loved</p>
           <h3 data-i18n="pr.biz">Business</h3>
           <p class="who" data-i18n="pr.biz.who">For owners with a team</p>
-          <p class="price">CA$59.99<small data-i18n="pr.mo">/month</small></p>
+          <p class="price"><span class="amt" data-cad="CA$59.99" data-usd="US$59.99">CA$59.99</span><small data-i18n="pr.mo">/month</small></p>
           <ul>
             <li data-i18n="pr.b1">Everything in Solo</li>
-            <li data-i18n="pr.b2">Your whole team, no extra cost</li>
+            <li data-i18n="pr.b2">Up to 10 cleaners, no fee per cleaner</li>
             <li data-i18n="pr.b3">Cleaner times, pay and tips</li>
-            <li data-i18n="pr.b4">100 text reminders a month</li>
+            <li data-i18n="pr.b5">Your replies reach clients by text</li>
+            <li data-i18n="pr.b4">100 text messages a month</li>
           </ul>
         </article>
+        <article class="plan">
+          <h3 data-i18n="pr.plus">Business Plus</h3>
+          <p class="who" data-i18n="pr.plus.who">For growing teams</p>
+          <p class="price"><span class="amt" data-cad="CA$99.99" data-usd="US$99.99">CA$99.99</span><small data-i18n="pr.mo">/month</small></p>
+          <ul>
+            <li data-i18n="pr.p1">Everything in Business</li>
+            <li data-i18n="pr.p2">Up to 25 cleaners</li>
+            <li data-i18n="pr.p3">250 text messages a month</li>
+            <li data-i18n="pr.p4">Pay export for your accountant</li>
+          </ul>
+        </article>
+      </div>
+      <div class="packs">
+        <p><b data-i18n="pk.h">Need more texts?</b> <span data-i18n="pk.1">Add extra texts anytime. They never expire.</span></p>
+        <p class="pk-prices"><span class="pk"><span data-i18n="pk.100">100 texts</span> · <span class="amt" data-cad="CA$9.99" data-usd="US$9.99">CA$9.99</span></span><span class="pk"><span data-i18n="pk.250">250 texts</span> · <span class="amt" data-cad="CA$19.99" data-usd="US$19.99">CA$19.99</span></span></p>
+        <p class="tiny" style="margin-top:8px" data-i18n="pk.more">More than 25 cleaners? Write to support@tendedapp.ca and we'll make a plan for your team.</p>
       </div>
       <div class="free">
         <h3 data-i18n="free.h">Free for your cleaners and clients</h3>
@@ -172,7 +193,8 @@
           <p><b data-i18n="free.k">Clients</b><span data-i18n="free.k1">Reminders, messages with you, extras and invoices in one place. Invite your clients to download it: they get instant updates for free, and your monthly texts last longer.</span></p>
         </div>
       </div>
-      <p class="tiny center" data-i18n="pr.note">Prices in Canadian dollars; taxes may apply. Text messages are for Canada and the US; everywhere else clients get free phone notifications.</p>
+      <p class="tiny center cur-ca" data-i18n="pr.note">Prices in Canadian dollars; taxes may apply. Text messages are for Canada and the US; everywhere else clients get free phone notifications.</p>
+      <p class="tiny center cur-us" hidden data-i18n="pr.noteus">Prices in US dollars; taxes may apply. Text messages are for Canada and the US; everywhere else clients get free phone notifications.</p>
     </div>
   </section>
 
@@ -216,6 +238,7 @@
     <p>© 2026 Tended · Toronto, Canada · <span data-i18n="ft.proud">Proudly Canadian</span></p>
   </div>
 </footer>
-<script src="assets/i18n.js"></script>
+<script src="assets/currency.js" defer></script>
+  <script src="assets/i18n.js"></script>
 </body>
 </html>
